@@ -1,0 +1,10 @@
+# Constraint Manager XML Generator Dependencies
+# Currently using only standard library modules:
+# - tkinter (GUI)
+# - xml.etree.ElementTree (XML processing)
+# - pathlib (file paths)
+# - shutil (file operations)
+# - datetime (timestamps)
+
+# If you need to add external packages in the future, add them here:
+# example-package==1.0.0 
